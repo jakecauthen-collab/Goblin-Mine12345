@@ -1,0 +1,16 @@
+{
+  "name": "jacobs-goblin-mine-1v1-server",
+  "version": "1.0.0",
+  "description": "Matchmaking, queue and relay server for Jacob's Goblin Mine 1v1 mode",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
